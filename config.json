@@ -1,0 +1,6 @@
+{
+  "chars": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@$#?",
+  "show_watermark": false,
+  "xsplits": 1,
+  "ysplits": 2
+}
